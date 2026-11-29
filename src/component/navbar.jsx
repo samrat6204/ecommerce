@@ -1,6 +1,7 @@
 import { NavLink, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
-import { API_URL, getUser, clearCartCache, isAdmin } from "../cartApi";
+import { getUser, clearCartCache, isAdmin } from "../cartApi";
+import { API_URL } from "../config";
 
 function Navbar() {
   const navigate = useNavigate();

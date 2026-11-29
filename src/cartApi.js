@@ -15,9 +15,7 @@
 
 
 // ─── API BASE URL ─────────────────────────────────────────────────────────────
-// All fetch() calls use this base URL.
-// Change this one line if the backend moves to a different address.
-export const API_URL = "https://saauzi-backend.onrender.com";
+import { API_URL } from "./config";
 
 
 // ─── DELIVERY FEE ────────────────────────────────────────────────────────────
