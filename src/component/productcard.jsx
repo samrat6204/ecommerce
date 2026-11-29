@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate } from "react-router-dom";
+import { API_URL } from "../config";
 import {
-  API_URL,
   ensureCart,
   getUser,
   getToken,

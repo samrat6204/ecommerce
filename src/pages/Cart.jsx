@@ -1,7 +1,7 @@
 import { useEffect, useState, useCallback } from "react";
 import { useNavigate } from "react-router-dom";
+import { API_URL } from "../config";
 import {
-  API_URL,
   DELIVERY_FEE,
   getUser,
   ensureCart,
