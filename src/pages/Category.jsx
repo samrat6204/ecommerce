@@ -119,7 +119,7 @@ function Category() {
 
         .admin-note {
           text-align: center;
-          font-size: 13px;
+          font-size: 14px;
           color: #6b7280;
           margin: 0 0 28px;
         }

@@ -122,7 +122,7 @@ function AddProduct() {
         .product-form {
           max-width: 600px;
           margin: 0 auto 50px auto;
-          padding: 26px;
+          padding: 28px;
           border: 1px solid #ddd;
           border-radius: 10px;
           background-color: #f9f9f9;
@@ -135,7 +135,7 @@ function AddProduct() {
         .form-group label {
           display: block;
           font-weight: bold;
-          margin-bottom: 8px;
+          margin-bottom: 10px;
         }
 
         .form-input,
@@ -166,7 +166,7 @@ function AddProduct() {
 
         .list-title {
           text-align: center;
-          font-size: 30px;
+          font-size: 32px;
           margin-bottom: 26px;
         }
 

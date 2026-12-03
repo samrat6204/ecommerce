@@ -47,6 +47,7 @@ export function getToken() {
  *     full_name   : string   — display name
  *     email       : string   — email address
  *     phone_number: string   — contact number
+ *     gender      : string   — selected gender
  *     is_admin    : boolean  — true for staff/admin accounts
  *   }
  *

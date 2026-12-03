@@ -12,6 +12,7 @@ function Register() {
     full_name: "",
     phone_number: "",
     email: "",
+    gender: "",
     password: "",
   });
 
@@ -200,6 +201,28 @@ function Register() {
 
             {errors.email && (
               <p style={styles.error}>{errors.email[0]}</p>
+            )}
+          </div>
+
+          <div>
+            <label style={styles.label}>Gender</label>
+
+            <select
+              name="gender"
+              value={formData.gender}
+              onChange={handleChange}
+              required
+              style={styles.input}
+            >
+              <option value="" disabled>Select gender</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="other">Other</option>
+              <option value="prefer_not_to_say">Prefer not to say</option>
+            </select>
+
+            {errors.gender && (
+              <p style={styles.error}>{errors.gender[0]}</p>
             )}
           </div>
 
