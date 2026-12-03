@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams, useLocation } from "react-router-dom";
-import { API_URL, getToken, flattenErrors, money } from "../cartApi";
+import { getToken, flattenErrors, money } from "../cartApi";
+import { API_URL } from "../config";
 
 function OrderSuccess() {
   const navigate = useNavigate();

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import ProductCard from "../component/productcard";
+import { API_URL } from "../config";
 
 function ProductPage() {
   const [products, setProducts] = useState([]);
@@ -7,7 +8,7 @@ function ProductPage() {
 
   const getProducts = async () => {
     try {
-      const response = await fetch("http://127.0.0.1:8000/products/");
+      const response = await fetch(`${API_URL}/products/`);
       const data = await response.json();
       console.log("Products:", data);
       setProducts(data);
@@ -18,7 +19,7 @@ function ProductPage() {
 
   const getCategories = async () => {
     try {
-      const response = await fetch("http://127.0.0.1:8000/categories/");
+      const response = await fetch(`${API_URL}/categories/`);
       const data = await response.json();
       console.log("Categories:", data);
       setCategories(data);

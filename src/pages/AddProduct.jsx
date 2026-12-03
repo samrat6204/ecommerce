@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { getToken, isAdmin, flattenErrors } from "../cartApi";
+import { API_URL } from "../config";
 
 function AddProduct() {
   const [products, setProducts] = useState([]);
@@ -13,7 +14,7 @@ function AddProduct() {
 
   // GET products
   const getProducts = async () => {
-    const response = await fetch("http://127.0.0.1:8000/products/");
+    const response = await fetch(`${API_URL}/products/`);
     const data = await response.json();
 
     setProducts(data);
@@ -21,7 +22,7 @@ function AddProduct() {
 
   // GET categories
   const getCategories = async () => {
-    const response = await fetch("http://127.0.0.1:8000/categories/");
+    const response = await fetch(`${API_URL}/categories/`);
     const data = await response.json();
 
     setCategories(data);
@@ -45,7 +46,7 @@ function AddProduct() {
     formData.append("category", category);
     if (image) formData.append("image", image);
 
-    const response = await fetch("http://127.0.0.1:8000/products/", {
+    const response = await fetch(`${API_URL}/products/`, {
       method: "POST",
       headers: {
         Authorization: `Bearer ${getToken()}`,
@@ -343,7 +344,7 @@ function AddProduct() {
               <div key={product.id} className="product-card">
                 {product.image && (
                   <img
-                    src={`http://127.0.0.1:8000${product.image}`}
+                    src={`${API_URL}${product.image}`}
                     alt={product.name}
                     style={{ width: "100%", height: 160, objectFit: "cover", borderRadius: 6, marginBottom: 12 }}
                   />
